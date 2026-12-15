@@ -46,3 +46,4 @@ Planned: buzzer, entry logging on the laptop (CSV), several named cards, master 
 - The system trusts the card UID only; UIDs can be copied. Not for real security use.
 - The RGB LED module is dim on 3.3 V outputs.
 - The LCD runs on 5 V and pulls SDA/SCL to 5 V; an I2C level shifter is recommended.
+# rfid-door-access
